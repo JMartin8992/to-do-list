@@ -7,7 +7,7 @@ todoForm.addEventListener("submit", function(event){
     event.preventDefault();
     //  addBtn.click();
     let list = document.createElement("li");
-    let userInput = formInput.value;
+    let userInput = formInput.value.trim();
  //   console.log(userInput);
         
     if(userInput !== ""){
@@ -16,4 +16,9 @@ todoForm.addEventListener("submit", function(event){
         list.classList.add("listClass");
         formInput.value = "";
     }
+        list.addEventListener("click", function(){
+        list.remove();
+    });
 });
+
+
