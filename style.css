@@ -1,2 +1,38 @@
-
-
+* {
+    box-sizing: border-box;
+}
+body {
+    display: flex;
+    align-items: center;
+    min-height: 100vh;
+    background-image: url(host1.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+}
+main {
+    margin: 0 auto;
+    border: 2px solid rgb(36, 36, 36);
+    padding: 10px;
+    box-shadow: 2px 4px 5px rgb(255, 233, 109);
+    background-color: crimson;
+    border-radius: 12px;
+}
+main h2 {
+    text-align: center;
+    font-weight: bold;
+    text-decoration: underline;
+    font-size: 2rem;
+}
+#todo-form input {
+    padding: 10px;
+    border: 2px solid gray;
+    border-radius: 7px;
+}
+#todo-form button {
+    padding: 10px;
+    background-color: blue;
+    border-radius: 7px;
+    color: white;
+}
