@@ -41,7 +41,8 @@ main h2 {
     padding: 10px;
     border: 2px solid rgb(255, 109, 109);
 }
-#todo-list li label {
+
+#todo-list li label , .listClass {
     background-color: gray;
     padding: 5px;
     display: block;
@@ -50,7 +51,7 @@ main h2 {
     transition: .3s ease;
     /* text-decoration:line-through; */
 }
-#todo-list li label:hover {
+#todo-list li label:hover , .listClass:hover {
     color: white;
     background-color: darkred;
 }
