@@ -36,3 +36,20 @@ main h2 {
     border-radius: 7px;
     color: white;
 }
+#todo-list {
+    list-style: none;
+    padding: 10px;
+    border: 2px solid rgb(255, 109, 109);
+}
+#todo-list li label {
+    background-color: gray;
+    padding: 5px;
+    display: block;
+    margin: 5px 0;
+    border-radius: 7px;
+    transition: .3s ease;
+}
+#todo-list li label:hover {
+    color: white;
+    background-color: darkred;
+}
