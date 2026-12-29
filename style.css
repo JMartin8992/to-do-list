@@ -45,18 +45,17 @@ main h2 {
 #todo-list li label , .listClass {
     background-color: gray;
     padding: 5px;
-    display: block;
+    /* display: block; */
     margin: 5px 0;
     border-radius: 4px;
     transition: .3s ease;
     /* text-decoration:line-through; */
+    overflow-wrap: anywhere;
+    display: flex;
+    /* flex-direction: row; */
+    gap: 1rem;
 }
 #todo-list li label:hover , .listClass:hover {
     color: white;
     background-color: darkred;
-}
-/* trying */
-
-.strike {
-    text-decoration: line-through;
 }
