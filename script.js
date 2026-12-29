@@ -41,7 +41,7 @@ todoForm.addEventListener("submit", function(event){
         if(event.target === list) {
             list.remove();
         }
-          //list.style.textDecoration = "line-through"; // will work on this here
+        
     });
 });
 
